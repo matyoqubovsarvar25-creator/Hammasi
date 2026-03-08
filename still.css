@@ -1,13 +1,25 @@
 body {
-    background-image: url("orqa-fon2.png");
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+
+   background-image: url("orqa-fon-uchun-rasmlar1.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    
+   
     
 }
+
 
 .container{
    position: relative;
    width: 100%;
    height: 550px;
-   border: 1px solid rgb(21, 21, 21);
+   border: 2px solid red;
+
+
    
 }
 .container h1{
